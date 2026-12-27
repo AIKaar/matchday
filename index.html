@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Matchday</title>
+<meta name="theme-color" content="#0b1220">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Matchday">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="bar"><h1>Match<em>day</em></h1><input type="date" id="pick" aria-label="Pick a date"></div>
+  <nav id="days" aria-label="Days"></nav>
+  <nav id="comps" aria-label="Competitions"></nav>
+</header>
+<main id="view"></main>
+<footer id="tabs">
+  <button data-tab="matches" class="on">Matches</button>
+  <button data-tab="table">Tables</button>
+</footer>
+<section id="sheet" hidden></section>
+<script src="app.js"></script>
+</body>
+</html>
